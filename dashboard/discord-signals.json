@@ -1,37 +1,37 @@
 {
-  "generated": "Sunday 29 November 2026 10:42 SGT",
+  "generated": "Sunday 29 November 2026 19:03 SGT",
   "teams": {
     "Team 1": {
       "blockers": [
+        {
+          "author": "sololeveller233637",
+          "content": "i might be wrong",
+          "ts_str": "2026-11-29 07:29:12",
+          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576500262619844683"
+        },
+        {
+          "author": "sololeveller233637",
+          "content": "@everyone this is an issue we need to figure this out pls respond",
+          "ts_str": "2026-11-29 07:19:04",
+          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576497713229340673"
+        },
+        {
+          "author": "jq0289",
+          "content": "The Backlog and DoD we previously compiled are more suitable to be used as attachments and as the original work records, which can help teachers review the tasks, acceptance criteria and evidence for ",
+          "ts_str": "2026-11-29 06:10:56",
+          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576480566822441151"
+        },
+        {
+          "author": "hawlermathew",
+          "content": "well in case if we cannot prepare our zip file on time then we can consider urs files with some adjustment maybe",
+          "ts_str": "2026-11-29 03:04:28",
+          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576433638994878547"
+        },
         {
           "author": "hawlermathew",
           "content": "its a log about what task have u done wrong or weakly and need to be improved for the next sprint (write them out if have, if no then try to state why is the done criteria successful))\n\nfor the checke",
           "ts_str": "2026-11-28 06:08:34",
           "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576117580534382603"
-        },
-        {
-          "author": "hawlermathew",
-          "content": "**A2 task assignments**\n\n@everyone I will update plan here\n\n**Task assignment: **\n- Anybody on that sprint who is R1 should be doing sprint_backlog.pdf, product_backlog.pdf and R1-DoD.docx\n- Others fr",
-          "ts_str": "2026-11-28 05:43:43",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576111327888408699"
-        },
-        {
-          "author": "hawlermathew",
-          "content": "does this help answer u <@1562513082276642913> ?",
-          "ts_str": "2026-11-28 04:15:36",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576089154486407220"
-        },
-        {
-          "author": "hawlermathew",
-          "content": "hope this help",
-          "ts_str": "2026-11-27 17:18:24",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1575923762736402588"
-        },
-        {
-          "author": "sololeveller233637",
-          "content": "And help u out",
-          "ts_str": "2026-11-27 14:08:39",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1575876011176755213"
         }
       ]
     },
