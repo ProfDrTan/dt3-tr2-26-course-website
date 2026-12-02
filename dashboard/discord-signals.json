@@ -1,39 +1,8 @@
 {
-  "generated": "Tuesday 01 December 2026 20:16 SGT",
+  "generated": "Wednesday 02 December 2026 19:00 SGT",
   "teams": {
     "Team 1": {
-      "blockers": [
-        {
-          "author": "sololeveller233637",
-          "content": "Not an issue",
-          "ts_str": "2026-11-29 14:19:01",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576603398080430302"
-        },
-        {
-          "author": "sololeveller233637",
-          "content": "It\u2019s a system setting not an issue",
-          "ts_str": "2026-11-29 14:08:28",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576600742817562786"
-        },
-        {
-          "author": "sololeveller233637",
-          "content": "We did nothing wrong",
-          "ts_str": "2026-11-29 14:08:10",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576600667592855553"
-        },
-        {
-          "author": "sololeveller233637",
-          "content": "Shouldn\u2019t be an big issue",
-          "ts_str": "2026-11-29 14:07:53",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576600593642819745"
-        },
-        {
-          "author": "sololeveller233637",
-          "content": "So we will be fine not an issue",
-          "ts_str": "2026-11-29 14:02:53",
-          "url": "https://discord.com/channels/1548703733813088256/1548705305062416415/1576599337817866353"
-        }
-      ]
+      "blockers": []
     },
     "Team 2": {
       "blockers": []
