@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 05:44 UTC",
+  "updated": "2026-12-13 20:30 UTC",
   "sprint_tag": "vW30",
   "sprint_deadline_utc": "2026-07-26T15:59:00Z",
   "midweek_artefact_name": "standup_midweek_W30",
@@ -43,7 +43,7 @@
           "author": "github-actions[bot]"
         }
       ],
-      "days_since_commit": 125,
+      "days_since_commit": 126,
       "contributors": [],
       "pr_history": {
         "total": 130,
@@ -266,7 +266,7 @@
       "open_prs": 0,
       "pr_titles": [],
       "pr_links": [],
-      "days_since_commit": 96,
+      "days_since_commit": 97,
       "contributors": [],
       "pr_history": {
         "total": 32,
@@ -509,7 +509,7 @@
       "open_prs": 0,
       "pr_titles": [],
       "pr_links": [],
-      "days_since_commit": 131,
+      "days_since_commit": 132,
       "contributors": [],
       "pr_history": {
         "total": 4,
@@ -612,7 +612,7 @@
           "author": "ProfDrTan"
         }
       ],
-      "days_since_commit": 0,
+      "days_since_commit": 1,
       "contributors": [
         {
           "name": "github-actions[bot]",
