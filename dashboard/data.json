@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 23:43 UTC",
+  "updated": "2026-12-19 02:43 UTC",
   "sprint_tag": "vW30",
   "sprint_deadline_utc": "2026-07-26T15:59:00Z",
   "midweek_artefact_name": "standup_midweek_W30",
@@ -580,11 +580,11 @@
       "repo": "Gong-yinxuan/CP3405",
       "prac": "B",
       "is_ultra": false,
-      "last_commit_sha": "bdea8eb",
-      "last_commit_msg": "chore: update Prism data 2026-12-14",
-      "last_commit_date": "2026-12-14 12:49",
+      "last_commit_sha": "f3a46fd",
+      "last_commit_msg": "chore: update Prism data 2026-12-19",
+      "last_commit_date": "2026-12-19 00:59",
       "last_commit_author": "github-actions[bot]",
-      "last_commit_url": "https://github.com/Gong-yinxuan/CP3405/commit/bdea8eb5344b6b5a8a8c75f9e431d75a4916c908",
+      "last_commit_url": "https://github.com/Gong-yinxuan/CP3405/commit/f3a46fdcfed66f455ec98ad12bd74e9d443391b9",
       "tags": [
         "vW31",
         "vW30",
@@ -597,8 +597,8 @@
       "sprint_tag_present": true,
       "last_run_name": "Update Market Data",
       "last_run_conclusion": "success",
-      "last_run_date": "2026-12-14 12:47",
-      "last_run_url": "https://github.com/Gong-yinxuan/CP3405/actions/runs/49289590493",
+      "last_run_date": "2026-12-19 00:58",
+      "last_run_url": "https://github.com/Gong-yinxuan/CP3405/actions/runs/50421961425",
       "last_run_was_filtered": true,
       "open_prs": 1,
       "pr_titles": [
@@ -612,17 +612,17 @@
           "author": "ProfDrTan"
         }
       ],
-      "days_since_commit": 4,
+      "days_since_commit": 0,
       "contributors": [
         {
           "name": "github-actions[bot]",
           "login": "github-actions[bot]",
           "kind": "bot",
-          "commits": 7,
-          "latest_date": "2026-12-14 12:49",
-          "latest_msg": "chore: update Prism data 2026-12-14",
-          "latest_sha": "bdea8eb",
-          "latest_url": "https://github.com/Gong-yinxuan/CP3405/commit/bdea8eb5344b6b5a8a8c75f9e431d75a4916c908"
+          "commits": 8,
+          "latest_date": "2026-12-19 00:59",
+          "latest_msg": "chore: update Prism data 2026-12-19",
+          "latest_sha": "f3a46fd",
+          "latest_url": "https://github.com/Gong-yinxuan/CP3405/commit/f3a46fdcfed66f455ec98ad12bd74e9d443391b9"
         }
       ],
       "pr_history": {
@@ -738,7 +738,7 @@
       "midweek_artefact": {
         "present": true,
         "path": "Week8/R2_Scrum_Master/standup_midweek_W30.md",
-        "url": "https://github.com/Gong-yinxuan/CP3405/blob/bdea8eb5344b6b5a8a8c75f9e431d75a4916c908/Week8/R2_Scrum_Master/standup_midweek_W30.md"
+        "url": "https://github.com/Gong-yinxuan/CP3405/blob/f3a46fdcfed66f455ec98ad12bd74e9d443391b9/Week8/R2_Scrum_Master/standup_midweek_W30.md"
       },
       "repo_url": "https://github.com/Gong-yinxuan/CP3405"
     },
