@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 08:32 UTC",
+  "updated": "2026-12-22 16:08 UTC",
   "sprint_tag": "vW30",
   "sprint_deadline_utc": "2026-07-26T15:59:00Z",
   "midweek_artefact_name": "standup_midweek_W30",
@@ -618,7 +618,7 @@
           "name": "github-actions[bot]",
           "login": "github-actions[bot]",
           "kind": "bot",
-          "commits": 7,
+          "commits": 6,
           "latest_date": "2026-12-21 04:24",
           "latest_msg": "chore: update Prism data 2026-12-21",
           "latest_sha": "dc07ade",
