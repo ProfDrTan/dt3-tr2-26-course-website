@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 13:45 UTC",
+  "updated": "2026-12-26 18:30 UTC",
   "sprint_tag": "vW30",
   "sprint_deadline_utc": "2026-07-26T15:59:00Z",
   "midweek_artefact_name": "standup_midweek_W30",
@@ -231,9 +231,9 @@
         ]
       },
       "midweek_artefact": {
-        "present": true,
-        "path": "sprints/standup_midweek_W30.md",
-        "url": "https://github.com/sinder38/Team-1-Prac-A-Project/blob/5c19cde5ee762cd9d86bb3c29befb1dbad4bea83/sprints/standup_midweek_W30.md"
+        "present": false,
+        "path": null,
+        "url": null
       },
       "repo_url": "https://github.com/sinder38/Team-1-Prac-A-Project"
     },
@@ -439,9 +439,9 @@
         ]
       },
       "midweek_artefact": {
-        "present": true,
-        "path": "evidence/progress_logs/standup_midweek_W30.md",
-        "url": "https://github.com/LuJunwen212/CP3405-Project/blob/db321adc887d1149e389761b12306ee6315a5d26/evidence/progress_logs/standup_midweek_W30.md"
+        "present": false,
+        "path": null,
+        "url": null
       },
       "repo_url": "https://github.com/LuJunwen212/CP3405-Project"
     },
@@ -736,9 +736,9 @@
         ]
       },
       "midweek_artefact": {
-        "present": true,
-        "path": "Week8/R2_Scrum_Master/standup_midweek_W30.md",
-        "url": "https://github.com/Gong-yinxuan/CP3405/blob/9805d38149e92317368adda80b092f02a857c3f5/Week8/R2_Scrum_Master/standup_midweek_W30.md"
+        "present": false,
+        "path": null,
+        "url": null
       },
       "repo_url": "https://github.com/Gong-yinxuan/CP3405"
     },
