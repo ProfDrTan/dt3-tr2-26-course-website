@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 13:02 UTC",
+  "updated": "2027-01-01 20:49 UTC",
   "sprint_tag": "vW30",
   "sprint_deadline_utc": "2026-07-26T15:59:00Z",
   "midweek_artefact_name": "standup_midweek_W30",
@@ -266,7 +266,7 @@
       "open_prs": 0,
       "pr_titles": [],
       "pr_links": [],
-      "days_since_commit": 115,
+      "days_since_commit": 116,
       "contributors": [],
       "pr_history": {
         "total": 32,
