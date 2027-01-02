@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 20:49 UTC",
+  "updated": "2027-01-02 01:46 UTC",
   "sprint_tag": "vW30",
   "sprint_deadline_utc": "2026-07-26T15:59:00Z",
   "midweek_artefact_name": "standup_midweek_W30",
@@ -503,8 +503,8 @@
       "sprint_tag_present": true,
       "last_run_name": "Auto Prediction",
       "last_run_conclusion": "failure",
-      "last_run_date": "2026-10-02 23:33",
-      "last_run_url": "https://github.com/wintwah-lwin/CP3405_Group_4/actions/runs/37078183529",
+      "last_run_date": "2026-09-25 23:06",
+      "last_run_url": "https://github.com/wintwah-lwin/CP3405_Group_4/actions/runs/36199700845",
       "last_run_was_filtered": true,
       "open_prs": 0,
       "pr_titles": [],
